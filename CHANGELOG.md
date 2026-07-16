@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.0.7
+### Backfill complete event history
+- Page backwards through gateway history using OnlyCat's `beforeGlobalId` cursor
+- Add an explicit, manual-only `all_history` option
+- Deduplicate paginated events and stop safely if a cursor does not advance
+- Preserve base event data when an old detailed summary is unavailable
+- Throttle gateway page and summary requests to at most one per second
+---
+
 ## v2.0.6
 ### Retain exact event-summary attribution
 - Publish event-summary RFID, direction, and action details on the flap event entity
