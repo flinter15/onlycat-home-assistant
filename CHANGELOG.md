@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.0.6
+### Retain exact event-summary attribution
+- Publish event-summary RFID, direction, and action details on the flap event entity
+- Fetch the latest event summary after reconnecting
+- Add a bounded, throttled manual action to backfill gateway history into Recorder
+- Keep historical replay isolated from live pet and device state
+---
+
 ## v2.0.5
 ### Update dependencies
 - Bump pytest-asyncio from 1.3.0 to 1.4.0 (#142)
@@ -17,4 +25,3 @@
 - Update test dependencies
 - Fix translations on setup screen
 ---
-
