@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.0.8
+### Recover dropped cloud connections
+- Detect a missing Socket.IO namespace before sending API calls
+- Reconnect with a single-flight exponential backoff loop
+- Restore live subscriptions through the existing reconnect listeners
+- Retry a call once when `BadNamespaceError` proves it was not sent
+---
+
 ## v2.0.7
 ### Backfill complete event history
 - Page backwards through gateway history using OnlyCat's `beforeGlobalId` cursor
