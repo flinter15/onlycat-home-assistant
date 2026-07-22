@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.0.9
+### Reconcile missed push events
+- Remember a bounded set of successfully processed event IDs per flap
+- Replay every unseen event from the latest gateway page after reconnecting
+- Reconcile the latest event page every 15 minutes to repair silent push gaps
+- Fetch summaries only for unseen events and retry incomplete summaries later
+---
+
 ## v2.0.8
 ### Recover dropped cloud connections
 - Detect a missing Socket.IO namespace before sending API calls
